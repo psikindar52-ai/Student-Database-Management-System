@@ -1,0 +1,79 @@
+# Student Database Management System
+ _________________________________________________________________________________________________________________
+                                      NOTE
+   Dont confused about image leave  direct opean README.md files
+  _____________________________________________________________________________________________________________________
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+A student database project with two separate applications:
+
+1.Desktop Application – built with Java Swing and MySQL.<-
+2.Web Application – built with PHP, HTML, CSS, and MySQL.<-
+
+Both applications connect to a MySQL database named `student_databas` and use the `student_record` table.
+
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@ Applications @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+
+
+-------------------- Java Desktop Application ---------------------------
+The desktop application allows users to manage student records.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Main features %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+- Add a student record.
+- Display all student records.
+- Search for a student by Student ID.
+- Update student details.
+- Delete a student record.
+
+Student information used by the desktop application:
+- Student ID
+- Name
+- Phone number
+- Date of birth
+- Course
+- Area
+
+See -> [Desktop Application READ.ME](desktop/README.md) for requirements and setup instructions.
+
+ ---------------------------- PHP Web Application ------------------------------------------------
+The web application provides a page to search for a student using Student ID and view the matching information.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Main features %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+- Enter a Student ID.
+- Search the MySQL database.
+- Display the student's ID, name, date of birth, phone number, and area.
+- Show a message when the Student ID is not found.
+
+See -> [Web Application READ.ME](web/README.md) for requirements and setup instructions.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% Shared Database %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The applications are configured to use:
+- Database name: `student_databas`
+- Table name: `student_record`
+
+The table must contain the columns used by the applications.
+The desktop application uses `Student_Id`, `Name`, `PhoneNo`, `DOB`, `Course`, and `Area`.
+The web application reads `Student_id`, `Name`, `DOB`, `PhoneNo`, and `Area`.
+
+Create and configure the database before running either application. Use the same database and
+table structure for both applications.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~Project Contents ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+Student Database/
+|
+└── MAIN README.md
+├── src/
+│   ├── AppGUI.java
+│   ├── DB_connection.java
+│   ├── Main.java
+│   ├── Table.java
+|    └── README.md
+│   └── web-ui/
+│       └── index.php
+        └── README.m
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The `desktop/` and `web/` README paths above show the suggested documentation locations.
+ Place the README files there, or adjust the links if you choose different locations.
